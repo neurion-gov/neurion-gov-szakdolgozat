@@ -1,0 +1,99 @@
+.dialog {
+  width: min(1280px, calc(100% - 24px));
+  max-height: 90dvh;
+  overflow-y: auto;
+  padding: 20px;
+  border: 1px solid #78938a;
+  border-radius: 6px;
+  color: var(--text);
+  background: white;
+}
+.dialog::backdrop {
+  background: #12251da6;
+}
+.header {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.header h2 {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin: 0;
+}
+.header button {
+  padding: 10px 12px;
+  min-height: 40px;
+  font: inherit;
+  border: 1px solid #728e86;
+  color: #154b42;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.pane {
+  min-width: 0;
+  border-top: 2px solid var(--accent);
+  padding-top: 12px;
+}
+.pane h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.dialog p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.boundary,
+.identifier,
+.context p {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.dialog pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  line-height: 1.6;
+}
+.text {
+  border-left: 3px solid var(--accent);
+  background: #edf5f1;
+  padding: 12px;
+  max-height: 50dvh;
+  overflow-y: auto;
+}
+.context {
+  border-top: 1px solid var(--border);
+  margin-top: 16px;
+  padding-top: 12px;
+}
+.context summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.error {
+  border-left: 3px solid #b54640;
+  color: #932a28;
+  background: #fff0ee;
+  padding: 12px;
+}
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .text {
+    max-height: none;
+  }
+  .dialog {
+    padding: 16px;
+  }
+}

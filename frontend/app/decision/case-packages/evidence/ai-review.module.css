@@ -1,0 +1,80 @@
+.panel {
+  border-top: 2px solid #386f69;
+  margin-top: 32px;
+  padding: 20px 0;
+  overflow-wrap: anywhere;
+}
+.panel h2 {
+  font-size: 1.3rem;
+}
+.panel h3,
+.panel h4 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.panel button,
+.panel select {
+  font: inherit;
+  padding: 10px;
+  min-height: 44px;
+  max-width: 100%;
+  border: 1px solid #527972;
+  border-radius: 4px;
+  background: white;
+  color: #173f38;
+}
+.panel .confirm {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.confirm input {
+  flex: 0 0 auto;
+  margin-top: 5px;
+}
+.panel button {
+  cursor: pointer;
+}
+.panel button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.panel label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  gap: 8px;
+  margin: 16px 0;
+}
+.panel select {
+  width: 100%;
+  min-width: 0;
+}
+.claim {
+  border-top: 1px solid #b9cac5;
+  margin-top: 20px;
+  padding: 14px 0;
+}
+.source {
+  padding: 10px 0;
+}
+.source summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.source p {
+  font-size: 0.85rem;
+}
+.source pre {
+  font: inherit;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-left: 3px solid #568b76;
+  padding-left: 12px;
+}
+.concern {
+  border-left: 3px solid #ba8e29;
+  padding: 4px 12px;
+  margin-top: 12px;
+}

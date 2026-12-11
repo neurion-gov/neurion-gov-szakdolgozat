@@ -1,0 +1,11 @@
+Hivatkozás	Fájl	Kézirat tartománya	Elérhető sorok
+search_case_package	backend/app/services/case_package_search.py	L49-L103	L49-L103
+run_case_evidence	backend/app/services/case_evidence_analysis.py	L123-L150	L123-L150
+A modelljavaslat mentése	backend/app/services/case_evidence_analysis.py	L239-L263	L239-L263
+accept_case_proposal	backend/app/services/case_evidence_analysis.py	L42-L71	L42-L71
+capture_input	backend/app/services/case_evidence_ai_review.py	L90-L144	L90-L144
+validate_proposal	backend/app/services/case_evidence_ai_review.py	L146-L180	L146-L180
+save_review	backend/app/services/case_evidence_review.py	L148-L199	L148-L197
+export_review	backend/app/services/case_review_export.py	L75-L89	L75-L89
+prepare_c	backend/app/research/comparative_study.py	L644-L677	L644-L677
+Az N04-es mérési rekord összefoglalója	docs/testing/comparative-study/CLOSURE.v2.md	L39-L40	L39-L40

@@ -1,0 +1,160 @@
+.header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+.header h1 {
+  font-size: 1.8rem;
+  margin: 8px 0;
+}
+.header p,
+.metadata {
+  overflow-wrap: anywhere;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: end;
+  padding: 20px 0;
+}
+.toolbar label {
+  display: grid;
+  gap: 8px;
+}
+.form {
+  padding: 16px 0;
+  min-width: 0;
+}
+.form fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 12px 0;
+}
+.form select,
+.form textarea,
+.toolbar select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #93a5a1;
+  border-radius: 4px;
+  padding: 10px;
+  font: inherit;
+  color: var(--text);
+  background: white;
+}
+.form textarea {
+  resize: vertical;
+}
+.form button,
+.toolbar button {
+  font: inherit;
+  border: 1px solid #728e86;
+  border-radius: 4px;
+  padding: 10px 12px;
+  background: white;
+  color: #154b42;
+  cursor: pointer;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.form button:disabled,
+.toolbar button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.form .save {
+  background: #176b59;
+  color: white;
+  font-weight: 700;
+}
+.claim {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  padding: 24px 0;
+  border-top: 1px solid #bdcbc6;
+}
+.claim h3,
+.addition h3 {
+  font-size: 1rem;
+  margin-top: 0;
+}
+.claim p,
+.claim pre,
+.addition pre,
+.metadata {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.human {
+  border-left: 3px solid #406fa3;
+  padding-left: 18px;
+  min-width: 0;
+}
+.source {
+  margin: 12px 0;
+  border-left: 3px solid #297f6d;
+  padding: 10px;
+}
+.source summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.source pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  line-height: 1.5;
+}
+.addition {
+  border-top: 1px solid #bdcbc6;
+  padding: 22px 0;
+}
+.addition .tag {
+  color: #244f83;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.catalog {
+  margin: 16px 0;
+  border-left: 3px solid #406fa3;
+  padding-left: 16px;
+}
+.catalog .option {
+  display: block;
+  border-top: 1px solid #d6dfdb;
+  padding: 14px 0;
+  font-weight: 400;
+}
+.catalog input {
+  margin-right: 8px;
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+.status {
+  padding: 12px;
+  background: #eaf1fa;
+  color: #244f83;
+}
+@media (max-width: 760px) {
+  .claim {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,244 @@
+.header,
+.hitHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.header {
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0 24px;
+}
+.header h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.header a,
+.identification a {
+  color: var(--accent-strong);
+}
+.boundary {
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  gap: 32px;
+  margin: 28px 0;
+}
+.layout > * {
+  min-width: 0;
+}
+.form {
+  display: grid;
+  gap: 12px;
+}
+.form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.form input,
+.form textarea,
+.form select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #93a5a1;
+  border-radius: 4px;
+  padding: 10px;
+  background: white;
+  color: var(--text);
+  font: inherit;
+}
+.form textarea {
+  resize: vertical;
+}
+.inputModes {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.inputModes label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 40px;
+}
+.inputModes input {
+  width: 18px;
+  height: 18px;
+}
+.plan {
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.plan small {
+  display: block;
+  color: var(--muted);
+}
+.originalQuestion {
+  white-space: pre-wrap;
+}
+.layout button,
+.dialog button {
+  padding: 10px 12px;
+  min-height: 40px;
+  font: inherit;
+  border: 1px solid #728e86;
+  background: white;
+  color: #154b42;
+  border-radius: 4px;
+  cursor: pointer;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.layout button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.layout .primary {
+  background: #176b59;
+  color: white;
+  font-weight: 700;
+}
+.results h2,
+.dialog h2 {
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+.results h3,
+.dialog h3 {
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.results p,
+.dialog p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.scope,
+.identification {
+  border-top: 1px solid var(--border);
+  padding: 16px 0;
+  margin-top: 20px;
+}
+.scope summary,
+.identification summary,
+.context summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.scope ul,
+.history {
+  list-style: none;
+  padding: 0;
+}
+.scope li {
+  display: grid;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.scope small {
+  color: var(--muted);
+}
+.history li {
+  margin-top: 10px;
+}
+.history button {
+  width: 100%;
+  text-align: left;
+}
+.hit {
+  border-top: 1px solid #bdcbc6;
+  padding: 20px 0;
+}
+.comparisonTools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 0;
+  border-top: 1px solid var(--border);
+}
+.comparisonPick {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  cursor: pointer;
+}
+.comparisonPick input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-strong);
+}
+.hitHeader span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.primaryText {
+  border-left: 3px solid var(--accent);
+  padding: 12px;
+  background: #edf5f1;
+}
+.hit > pre {
+  max-height: 320px;
+  overflow-y: auto;
+}
+.hit pre,
+.dialog pre,
+.context pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  line-height: 1.6;
+}
+.context {
+  margin-top: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.context p,
+.identification p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.warning {
+  background: #fff7d9;
+  color: #5d470a;
+  padding: 12px;
+}
+.error {
+  background: #fff0ee;
+  color: #932a28;
+  padding: 12px;
+  border-left: 3px solid #b54640;
+}
+.dialog {
+  width: min(900px, calc(100% - 24px));
+  max-height: 85vh;
+  border: 1px solid #78938a;
+  border-radius: 6px;
+  color: var(--text);
+  padding: 20px;
+}
+.dialog::backdrop {
+  background: #12251da6;
+}
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .header {
+    align-items: flex-start;
+  }
+}
